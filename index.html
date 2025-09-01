@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeedTyping Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <img src="assets/blue.png" alt="Logo" class="logo">
+    <h1 class="title">SpeedTyping Pro</h1>
+  </header>
+  <main class="main-container">
+    <!-- Login / Signup -->
+    <section id="login-section" class="card">
+      <h2>Login / Sign Up</h2>
+      <input id="username" type="text" placeholder="Username">
+      <input id="email" type="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+      <div class="button-group">
+        <button id="signup-btn">Sign Up</button>
+        <button id="login-btn">Login</button>
+      </div>
+    </section>
+    <!-- Home -->
+    <section id="home-section" class="card hidden">
+      <h2>Welcome <span id="profile-name"></span>!</h2>
+      <button id="logout-btn">Logout</button>
+      <button id="auto-race-btn">Race</button>
+      <div id="admin-text-btn-container"></div>
+      <div id="friends-section">
+        <h3>Friends</h3>
+        <ul id="friends-list"></ul>
+        <button id="add-friend-btn">Add Friend</button>
+      </div>
+    </section>
+    <!-- Race -->
+    <section id="race-section" class="card hidden">
+      <h2>Race Room: <span id="room-id-display"></span></h2>
+      <div id="waiting-players" class="hidden">Waiting for players...</div>
+      <div id="race-countdown" class="race-countdown">Waiting for race...</div>
+      <div id="race-text-container" class="race-text-container"></div>
+      <input id="typing-input" type="text" class="hidden">
+      <div class="race-controls">
+        <span id="wpm-display">WPM: 0</span>
+        <span id="streak-display">Streak: 0</span>
+      </div>
+      <div id="players-container"></div>
+    </section>
+    <!-- Leaderboard -->
+    <section id="leaderboard-section" class="card hidden">
+      <h2>Leaderboard</h2>
+      <ul id="leaderboard-list"></ul>
+    </section>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
